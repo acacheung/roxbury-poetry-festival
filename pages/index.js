@@ -14,9 +14,11 @@ const featuredSessions = [
   },
   {
     title: 'Lunch Time Craft Talk',
-    meta: '1:00pm - 2:15pm | Details forthcoming',
+    meta: '1:00pm - 2:15pm | Craft talk with Keith S. Wilson',
+    image: '/img/speakers/2026/keith-s-wilson.jpg',
+    imageAlt: 'Keith S. Wilson',
     description:
-      'The lunch time craft talk speaker and session details are still being finalized.',
+      'Keith S. Wilson is a poet, game designer, and multimedia artist living in Chicago. He is an Affrilachian Poet and a Cave Canem fellow whose books include Fieldnotes on Ordinary Love and Games for Children.',
   },
 ]
 

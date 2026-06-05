@@ -126,6 +126,50 @@ const speakers = [
     ),
   },
   {
+    name: 'Keith S. Wilson',
+    slug: 'keith-s-wilson',
+    role: 'Poet, game designer, and multimedia artist',
+    image: '/img/speakers/2026/keith-s-wilson.jpg',
+    bio: (
+      <>
+        Keith S. Wilson is a poet, game designer, and multimedia artist living
+        in Chicago. He is an Affrilachian Poet and a Cave Canem fellow. A
+        recipient of an NEA Fellowship, an Elizabeth George Foundation Grant,
+        and an Illinois Arts Council Agency Award, Keith has received both a
+        Kenyon Review Fellowship and a Stegner Fellowship. Additionally, he has
+        received fellowships or grants from Bread Loaf, Tin House, the MacDowell
+        Colony, Vermont Studio Center, UCross, the Millay Colony, and James
+        Merrill House, among others. Wilson was a Gregory Djanikian Scholar, and
+        his poetry has won the Rumi Prize and been anthologized in{' '}
+        <em>Best New Poets</em> and <em>Best of the Net</em>. His book,{' '}
+        <em>Fieldnotes on Ordinary Love</em> (Copper Canyon), was recognized by
+        the <em>New York Times</em> as a best new book of poetry. His second
+        book, <em>Games for Children</em> (Milkweed Editions), was a winner of
+        the National Poetry Series.
+        <br />
+        <br />
+        Wilson&apos;s nonfiction has won an Indiana Review Nonfiction Prize and
+        the Redivider Blurred Line Prize, and has been anthologized in the
+        award-winning collection{' '}
+        <em>Appalachian Reckoning: A Region Responds to Hillbilly Elegy</em>.
+        His poetry and prose have appeared in <em>Elle</em>, <em>Poetry</em>,{' '}
+        <em>The Kenyon Review</em>, and <em>Crab Orchard Review</em>, among
+        others.
+        <br />
+        <br />
+        Wilson&apos;s work in game design and new media includes the educational
+        video game Caduceus Quest; Once Upon a Tale, a storytelling card game
+        designed for Lurie Children&apos;s Hospital of Chicago in collaboration
+        with The Field Museum of Chicago; and alternate reality games (ARGs) for
+        the University of Chicago. He has worked with or taught new media with
+        Kenyon College, the Field Museum, the Adler Planetarium, and the
+        University of Chicago. Wilson&apos;s visual art has appeared at the Hyde
+        Park Art Center, where he was a Radicle Fellow, and the Bridgeport Art
+        Center.
+      </>
+    ),
+  },
+  {
     name: 'Crystal Valentine',
     slug: 'crystal-valentine',
     role: 'Poet, educator, and organizer',

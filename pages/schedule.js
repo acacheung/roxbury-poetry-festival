@@ -38,6 +38,7 @@ const speakerNamesBySlug = {
   'jill-mcdonough': 'Jill McDonough',
   'kayla-kennedy': 'Kayla Kennedy',
   'kes-maro': 'Kes Maro',
+  'keith-s-wilson': 'Keith S. Wilson',
   'kwame-dawes': 'Kwame Dawes',
   'lin-flores': 'Lin Flores',
   'maria-pinto': 'Maria Pinto',
@@ -115,25 +116,14 @@ const scheduleBlocks = [
           'This panel discussion will explore the past and present future of Roxbury. It offers a space for natives, transplants, and others to discuss a dreamscape for Roxbury&apos;s future. This is the third and final installment of the session.',
       },
       {
-        title: 'Goin’ Up Yonder: Religion in Black Poetics',
-        meta: 'Panel reading with Quintin Collins, Matthew E. Henry, and Sarah Kersey',
-        images: [
-          {
-            src: '/img/speakers/2026/Collins, Quintin 2024 self-portrait (1).jpg',
-            alt: 'Quintin Collins',
-          },
-          {
-            src: '/img/speakers/2026/MEH (d).jpg',
-            alt: 'Matthew E. Henry',
-          },
-          {
-            src: '/img/speakers/2026/Kersey, Sarah.jpeg',
-            alt: 'Sarah Kersey',
-          },
-        ],
-        speakerSlugs: ['quintin-collins', 'matthew-e-henry', 'sarah-kersey'],
+        title:
+          'For the Culture: Journalism, Resistance, and the Practice of Black Joy',
+        meta: 'Craft talk & workshop with Jeneé Osterheldt',
+        image: '/img/speakers/2026/Jenee-Osterheldt.jpg',
+        imageAlt: 'Jeneé Osterheldt',
+        speakerSlugs: ['jenee-osterheldt'],
         description:
-          'For many in the Black American community, religion played a large role in upbringing. Four writers will read poems that include imagery, diction, and other aspects of religion, then discuss how these influences appear in and drive their work.',
+          'This lecture-meets-workshop explores the power of journalism, storytelling, and cultural curation as tools for documenting Black life, joy, and resistance. The session is ideal for writers, journalists, poets, artists, organizers, content creators, and anyone interested in storytelling as a practice of liberation and joy.',
       },
       {
         title: 'FUNNY HA HA: Writing Hilarious Poems with Jill McDonough',
@@ -151,9 +141,12 @@ const scheduleBlocks = [
     category: 'Lunch Time Craft Talk',
     featured: {
       title: 'Lunch Time Craft Talk',
-      meta: 'Details forthcoming',
+      meta: 'Craft talk with Keith S. Wilson',
+      image: '/img/speakers/2026/keith-s-wilson.jpg',
+      imageAlt: 'Keith S. Wilson',
+      speakerSlugs: ['keith-s-wilson'],
       description:
-        'The lunch time craft talk speaker and session details are still being finalized.',
+        'Keith S. Wilson is a poet, game designer, and multimedia artist living in Chicago. He is an Affrilachian Poet and a Cave Canem fellow whose books include Fieldnotes on Ordinary Love and Games for Children.',
     },
   },
   {
@@ -236,14 +229,25 @@ const scheduleBlocks = [
           'Join queer Palestinian writers, poets, editors, and organizers for a reading and roundtable focused on Homosexual Intifada, a new anthology of global queer Palestinian literature edited by Hannah Moushabeck and George Abraham and published by Interlink Books.',
       },
       {
-        title:
-          'For the Culture: Journalism, Resistance, and the Practice of Black Joy',
-        meta: 'Craft talk & workshop with Jeneé Osterheldt',
-        image: '/img/speakers/2026/Jenee-Osterheldt.jpg',
-        imageAlt: 'Jeneé Osterheldt',
-        speakerSlugs: ['jenee-osterheldt'],
+        title: 'Goin’ Up Yonder: Religion in Black Poetics',
+        meta: 'Panel reading with Quintin Collins, Matthew E. Henry, and Sarah Kersey',
+        images: [
+          {
+            src: '/img/speakers/2026/Collins, Quintin 2024 self-portrait (1).jpg',
+            alt: 'Quintin Collins',
+          },
+          {
+            src: '/img/speakers/2026/MEH (d).jpg',
+            alt: 'Matthew E. Henry',
+          },
+          {
+            src: '/img/speakers/2026/Kersey, Sarah.jpeg',
+            alt: 'Sarah Kersey',
+          },
+        ],
+        speakerSlugs: ['quintin-collins', 'matthew-e-henry', 'sarah-kersey'],
         description:
-          'This lecture-meets-workshop explores the power of journalism, storytelling, and cultural curation as tools for documenting Black life, joy, and resistance. The session is ideal for writers, journalists, poets, artists, organizers, content creators, and anyone interested in storytelling as a practice of liberation and joy.',
+          'For many in the Black American community, religion played a large role in upbringing. Four writers will read poems that include imagery, diction, and other aspects of religion, then discuss how these influences appear in and drive their work.',
       },
       {
         title: 'If You Can Feel It / You Can Speak It',
